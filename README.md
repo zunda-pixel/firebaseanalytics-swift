@@ -1,5 +1,9 @@
 # firebaseanalytics-swift
 
+> [!WARNING]
+> This repository has been archived. Analytics is now part of [firebase-swift](https://github.com/zunda-pixel/firebase-swift).
+> Depend on `firebase-swift` and use `.product(name: "Analytics", package: "firebase-swift")`. `import Analytics` stays the same.
+
 > [!IMPORTANT]
 > This project is under development
 
